@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+langchain
+langchain-huggingface
+python-dotenv
+pinecone-client
+PyPDF2
